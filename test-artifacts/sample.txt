@@ -1,0 +1,2 @@
+Sample test file for PR isolation.
+Created on 2026-08-06.
